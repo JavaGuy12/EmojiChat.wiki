@@ -5,7 +5,7 @@ Currently, **EmojiChat** has only four emojis, but that could change __(If you s
 
 ## Emojis:
 
-<3 is ♥, 
-:shrug: is ¯\_(ツ)_/¯, 
-:) is 🙂 , 
-:( is 🙁
+<3 is ♥ \n
+:shrug: is ¯\_(ツ)_/¯ \n
+:) is 🙂 \n
+:( is 🙁 \n
